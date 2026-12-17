@@ -1,0 +1,541 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resident &amp; Parent Reviews — SAMPLE PG</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#082567',
+        'royal-blue': '#1034A6',
+        'sapphire-blue': '#3457D5',
+        'soft-ice-blue': '#F4F8FF',
+        'crisp-white': '#FFFFFF',
+        'primary': '#082567',
+        'on-primary': '#FFFFFF',
+        'secondary': '#1034A6',
+        'on-secondary': '#FFFFFF',
+        'accent': '#3457D5',
+        'on-accent': '#FFFFFF',
+        'surface': '#FFFFFF',
+        'on-surface': '#082567',
+        'surface-alt': '#F4F8FF',
+        'on-surface-alt': '#082567',
+        'surface-container': '#EAF1FF',
+        'on-surface-container': '#213145',
+        'text-muted': '#505F76',
+        'border-subtle': '#D3E4FE',
+        'border-slate': '#E1E1EE',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Persistent Sticky Top Navbar -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-border-slate">
+      <div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+        <a href="../home/Home.html" class="flex items-center gap-gutter-sm shrink-0">
+          <div class="w-10 h-10 rounded-sm bg-secondary text-on-secondary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">apartment</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-primary leading-tight" data-design-text-token="title-md">SAMPLE PG</span>
+            <span class="hidden sm:block font-label text-label-sm text-text-muted" data-design-text-token="label-sm">Greater Noida</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="../home/Home.html" class="font-label text-label-lg text-text-muted hover:text-accent transition-colors duration-state-change py-1" data-design-text-token="label-lg">Home</a>
+          <a href="../about-us/AboutUs.html" class="font-label text-label-lg text-text-muted hover:text-accent transition-colors duration-state-change py-1" data-design-text-token="label-lg">About Us</a>
+          <a href="../services-amenities/ServicesAndAmenities.html" class="font-label text-label-lg text-text-muted hover:text-accent transition-colors duration-state-change py-1" data-design-text-token="label-lg">Services</a>
+          <a href="../rooms-gallery/RoomsAndGallery.html" class="font-label text-label-lg text-text-muted hover:text-accent transition-colors duration-state-change py-1" data-design-text-token="label-lg">Rooms &amp; Meals</a>
+          <a href="../reviews/Reviews.html" aria-current="page" class="font-label text-label-lg text-secondary border-b-2 border-secondary py-1" data-design-text-token="label-lg">Reviews</a>
+          <a href="../contact/ContactUs.html" class="font-label text-label-lg text-text-muted hover:text-accent transition-colors duration-state-change py-1" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <button data-component-id="button-nav-cta" data-component-type="button" data-component-variant="primary" type="button" onclick="openVisitModal()" class="inline-flex items-center justify-center gap-gutter-sm px-4 sm:px-5 py-2.5 rounded bg-secondary text-on-secondary font-label text-label-lg hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change shrink-0">
+            <span data-design-text-token="label-lg">Book a Visit</span>
+          </button>
+
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" onclick="toggleMobileNav()" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-border-slate bg-surface text-primary hover:bg-surface-alt hover:border-accent hover:text-accent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-nav" class="hidden lg:hidden border-t border-border-slate bg-surface px-page-margin py-gutter-md">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-sm">
+          <a href="../home/Home.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2" data-design-text-token="label-lg">Home</a>
+          <a href="../about-us/AboutUs.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2" data-design-text-token="label-lg">About Us</a>
+          <a href="../services-amenities/ServicesAndAmenities.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2" data-design-text-token="label-lg">Services</a>
+          <a href="../rooms-gallery/RoomsAndGallery.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2" data-design-text-token="label-lg">Rooms &amp; Meals</a>
+          <a href="../reviews/Reviews.html" aria-current="page" class="font-label text-label-lg text-secondary py-2" data-design-text-token="label-lg">Reviews</a>
+          <a href="../contact/ContactUs.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2" data-design-text-token="label-lg">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 1. Hero & Rating Breakdown -->
+      <section class="bg-surface py-section-sm md:py-section-lg">
+        <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col items-start gap-gutter-md">
+            <span class="inline-flex items-center gap-gutter-xs px-3.5 py-1.5 rounded-full bg-surface-alt border border-border-subtle text-secondary font-label text-label-sm">
+              <span class="material-symbols-outlined text-body-sm text-accent" aria-hidden="true">reviews</span>
+              <span data-design-text-token="label-sm">Resident &amp; Parent Feedback</span>
+            </span>
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+              Trusted by Students, Professionals &amp; Parents
+            </h1>
+            <p class="font-body text-body-lg text-text-muted max-w-prose text-pretty" data-design-text-token="body-lg">
+              Read real sample experiences from residents staying in our Greater Noida (ALPHA 1) and Dehradun (ALPHA 2) Boys &amp; Girls wings.
+            </p>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded border border-border-slate bg-surface-alt p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md border-b border-border-subtle pb-gutter-md">
+                <div class="flex items-baseline gap-gutter-sm">
+                  <span data-pg-count class="font-display text-display-lg text-secondary tabular-nums">4.8</span>
+                  <span class="font-body text-body-md text-text-muted">/ 5.0</span>
+                </div>
+                <div class="flex flex-col items-start sm:items-end">
+                  <div class="flex items-center gap-1 text-accent">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">star</span>
+                  </div>
+                  <span class="font-label text-label-sm text-text-muted">Based on 184 verified resident stays</span>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex justify-between font-label text-label-sm text-on-surface"><span>Safety &amp; Wardens</span><span>4.9</span></div>
+                  <div class="h-2 rounded-full bg-surface border border-border-subtle overflow-hidden"><div data-pg-bar="98%" class="h-full bg-secondary w-[98%]"></div></div>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex justify-between font-label text-label-sm text-on-surface"><span>Room Cleanliness</span><span>4.8</span></div>
+                  <div class="h-2 rounded-full bg-surface border border-border-subtle overflow-hidden"><div data-pg-bar="96%" class="h-full bg-secondary w-[96%]"></div></div>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex justify-between font-label text-label-sm text-on-surface"><span>Homely Meals</span><span>4.7</span></div>
+                  <div class="h-2 rounded-full bg-surface border border-border-subtle overflow-hidden"><div data-pg-bar="94%" class="h-full bg-secondary w-[94%]"></div></div>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="flex justify-between font-label text-label-sm text-on-surface"><span>Wi-Fi &amp; Power Backup</span><span>4.8</span></div>
+                  <div class="h-2 rounded-full bg-surface border border-border-subtle overflow-hidden"><div data-pg-bar="96%" class="h-full bg-secondary w-[96%]"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Filterable Reviews Grid -->
+      <section class="bg-surface-alt border-t border-border-slate py-section-sm md:py-section-lg">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <h2 class="font-headline text-headline-md text-on-surface">Resident &amp; Parent Stories</h2>
+            <div role="tablist" aria-label="Filter reviews" class="flex flex-wrap items-center gap-gutter-xs p-1 rounded bg-surface border border-border-slate">
+              <button type="button" onclick="filterReviews('all')" id="rev-filter-all" class="px-3.5 py-1.5 rounded-sm bg-secondary text-on-secondary font-label text-label-md">All</button>
+              <button type="button" onclick="filterReviews('alpha1')" id="rev-filter-alpha1" class="px-3.5 py-1.5 rounded-sm text-text-muted hover:text-primary font-label text-label-md">ALPHA 1 (Greater Noida)</button>
+              <button type="button" onclick="filterReviews('alpha2')" id="rev-filter-alpha2" class="px-3.5 py-1.5 rounded-sm text-text-muted hover:text-primary font-label text-label-md">ALPHA 2 (Dehradun)</button>
+              <button type="button" onclick="filterReviews('parent')" id="rev-filter-parent" class="px-3.5 py-1.5 rounded-sm text-text-muted hover:text-primary font-label text-label-md">Parents</button>
+            </div>
+          </div>
+
+          <div id="reviews-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <article data-category="alpha1" class="review-card h-full rounded border border-border-slate bg-surface p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between">
+                  <span class="px-2.5 py-1 rounded-full bg-surface-alt border border-border-subtle text-secondary font-label text-label-sm">ALPHA 1 • Twin Sharing</span>
+                  <span class="font-label text-label-sm text-accent">5.0 ★</span>
+                </div>
+                <p class="font-body text-body-md text-text-muted">“Moved to Knowledge Park for B.Tech 2nd year. The Wi-Fi stays rock-solid during late-night project submissions and the Rajma-Chawal on Mondays genuinely feels like home.”</p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-border-slate flex items-center justify-between">
+                <div>
+                  <div class="font-title text-title-md text-on-surface">Aarav Sharma</div>
+                  <div class="font-body text-body-sm text-text-muted">B.Tech CSE • Stayed 14 months</div>
+                </div>
+                <span class="font-label text-label-sm text-success">Verified</span>
+              </footer>
+            </article>
+
+            <article data-category="alpha2 parent" class="review-card h-full rounded border border-border-slate bg-surface p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between">
+                  <span class="px-2.5 py-1 rounded-full bg-surface-alt border border-border-subtle text-secondary font-label text-label-sm">ALPHA 2 • Parent</span>
+                  <span class="font-label text-label-sm text-accent">5.0 ★</span>
+                </div>
+                <p class="font-body text-body-md text-text-muted">“As parents sending our daughter to Dehradun for the first time, the separate Girls wing and female warden gave us complete peace of mind. Clean kitchen and very responsive staff.”</p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-border-slate flex items-center justify-between">
+                <div>
+                  <div class="font-title text-title-md text-on-surface">Sunita Verma</div>
+                  <div class="font-body text-body-sm text-text-muted">Parent (Girls Wing) • Lucknow</div>
+                </div>
+                <span class="font-label text-label-sm text-success">Verified</span>
+              </footer>
+            </article>
+
+            <article data-category="alpha1" class="review-card h-full rounded border border-border-slate bg-surface p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between">
+                  <span class="px-2.5 py-1 rounded-full bg-surface-alt border border-border-subtle text-secondary font-label text-label-sm">ALPHA 1 • Single Room</span>
+                  <span class="font-label text-label-sm text-accent">4.8 ★</span>
+                </div>
+                <p class="font-body text-body-md text-text-muted">“Working hybrid in Noida Sector 142 and staying here has been effortless. Power backup kicks in within seconds and the laundry machines save hours every weekend.”</p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-border-slate flex items-center justify-between">
+                <div>
+                  <div class="font-title text-title-md text-on-surface">Rohan Kulkarni</div>
+                  <div class="font-body text-body-sm text-text-muted">Software Analyst • Stayed 9 months</div>
+                </div>
+                <span class="font-label text-label-sm text-success">Verified</span>
+              </footer>
+            </article>
+
+            <article data-category="alpha2" class="review-card h-full rounded border border-border-slate bg-surface p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between">
+                  <span class="px-2.5 py-1 rounded-full bg-surface-alt border border-border-subtle text-secondary font-label text-label-sm">ALPHA 2 • Twin Sharing</span>
+                  <span class="font-label text-label-sm text-accent">4.9 ★</span>
+                </div>
+                <p class="font-body text-body-md text-text-muted">“Very quiet study environment surrounded by greenery. Having RO water dispensers on every floor and hot water geysers during Dehradun winters makes a huge difference.”</p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-border-slate flex items-center justify-between">
+                <div>
+                  <div class="font-title text-title-md text-on-surface">Ananya Rawat</div>
+                  <div class="font-body text-body-sm text-text-muted">MBA Student • Stayed 11 months</div>
+                </div>
+                <span class="font-label text-label-sm text-success">Verified</span>
+              </footer>
+            </article>
+
+            <article data-category="alpha1 parent" class="review-card h-full rounded border border-border-slate bg-surface p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between">
+                  <span class="px-2.5 py-1 rounded-full bg-surface-alt border border-border-subtle text-secondary font-label text-label-sm">ALPHA 1 • Parent</span>
+                  <span class="font-label text-label-sm text-accent">4.7 ★</span>
+                </div>
+                <p class="font-body text-body-md text-text-muted">“Transparent rent with zero surprise electricity or water bills for common areas. When my son was unwell during exams, the warden arranged khichdi and check-ins.”</p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-border-slate flex items-center justify-between">
+                <div>
+                  <div class="font-title text-title-md text-on-surface">Rajesh Mishra</div>
+                  <div class="font-body text-body-sm text-text-muted">Parent (Boys Wing) • Kanpur</div>
+                </div>
+                <span class="font-label text-label-sm text-success">Verified</span>
+              </footer>
+            </article>
+
+            <article data-category="alpha2" class="review-card h-full rounded border border-border-slate bg-surface p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between">
+                  <span class="px-2.5 py-1 rounded-full bg-surface-alt border border-border-subtle text-secondary font-label text-label-sm">ALPHA 2 • Triple Sharing</span>
+                  <span class="font-label text-label-sm text-accent">4.8 ★</span>
+                </div>
+                <p class="font-body text-body-md text-text-muted">“Joined with two college batchmates. Even in triple sharing, each of us got our own study desk, wardrobe, and plug points near the bed. Super neat housekeeping.”</p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-border-slate flex items-center justify-between">
+                <div>
+                  <div class="font-title text-title-md text-on-surface">Karan Negi</div>
+                  <div class="font-body text-body-sm text-text-muted">BBA Student • Stayed 8 months</div>
+                </div>
+                <span class="font-label text-label-sm text-success">Verified</span>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Submit Sample Review -->
+      <section class="bg-surface border-t border-border-slate py-section-sm md:py-section-lg">
+        <div class="max-w-3xl mx-auto px-page-margin flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-md text-on-surface">Share Your Resident Feedback</h2>
+            <p class="font-body text-body-md text-text-muted">Current and former residents can add a quick review below to preview how it appears on the page.</p>
+          </div>
+          <form onsubmit="addSampleReview(event)" class="rounded border border-border-slate bg-surface-alt p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="rev-name" class="font-label text-label-md text-on-surface">Your Name</label>
+                <input id="rev-name" type="text" required placeholder="e.g. Priya Singh" class="rounded-sm border border-border-slate bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-accent focus:ring-accent">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="rev-branch" class="font-label text-label-md text-on-surface">Branch</label>
+                <select id="rev-branch" class="rounded-sm border border-border-slate bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-accent focus:ring-accent">
+                  <option value="alpha1">ALPHA 1 (Greater Noida)</option>
+                  <option value="alpha2">ALPHA 2 (Dehradun)</option>
+                </select>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="rev-role" class="font-label text-label-md text-on-surface">Role / Room</label>
+                <input id="rev-role" type="text" required placeholder="e.g. Twin Sharing" class="rounded-sm border border-border-slate bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-accent focus:ring-accent">
+              </div>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="rev-text" class="font-label text-label-md text-on-surface">Your Review</label>
+              <textarea id="rev-text" rows="3" required placeholder="Tell parents &amp; students about rooms, meals, and safety..." class="rounded-sm border border-border-slate bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-accent focus:ring-accent"></textarea>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-md">
+              <span id="rev-added-msg" class="hidden font-label text-label-md text-success">Added your review to the list above!</span>
+              <button type="submit" class="ml-auto inline-flex items-center justify-center px-6 py-2.5 rounded bg-secondary text-on-secondary font-label text-label-lg hover:bg-accent transition-colors duration-state-change">Post Sample Review</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Persistent Deep Navy Footer -->
+    <footer id="footer-contact" class="bg-primary text-on-primary">
+      <div class="max-w-7xl mx-auto px-page-margin py-section-sm grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-9 h-9 rounded-sm bg-secondary text-on-secondary flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">apartment</span>
+            </div>
+            <span class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">SAMPLE PG</span>
+          </div>
+          <p class="font-body text-body-sm text-border-subtle max-w-prose text-pretty" data-design-text-token="body-sm">
+            Safe, hygienic, and comfortable Paying Guest accommodation with separate Boys and Girls wings in Greater Noida and Dehradun.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-lg text-on-primary" data-design-text-token="label-lg">Quick Links</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-border-subtle">
+            <li><a href="../home/Home.html" class="hover:text-on-primary transition-colors duration-state-change" data-design-text-token="body-sm">Home</a></li>
+            <li><a href="../about-us/AboutUs.html" class="hover:text-on-primary transition-colors duration-state-change" data-design-text-token="body-sm">About Us</a></li>
+            <li><a href="../services-amenities/ServicesAndAmenities.html" class="hover:text-on-primary transition-colors duration-state-change" data-design-text-token="body-sm">Services</a></li>
+            <li><a href="../rooms-gallery/RoomsAndGallery.html" class="hover:text-on-primary transition-colors duration-state-change" data-design-text-token="body-sm">Rooms &amp; Meals</a></li>
+            <li><a href="../reviews/Reviews.html" class="hover:text-on-primary transition-colors duration-state-change" data-design-text-token="body-sm">Reviews</a></li>
+            <li><a href="../contact/ContactUs.html" class="hover:text-on-primary transition-colors duration-state-change" data-design-text-token="body-sm">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-lg text-on-primary" data-design-text-token="label-lg">Locations</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-border-subtle">
+            <li data-design-text-token="body-sm">Greater Noida</li>
+            <li data-design-text-token="body-sm">Dehradun</li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-lg text-on-primary" data-design-text-token="label-lg">Contact</h3>
+          <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-border-subtle">
+            <li class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">call</span>
+              <span class="tabular-nums" data-design-text-token="body-sm">98xxxxxxxx</span>
+            </li>
+            <li class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">mail</span>
+              <span data-design-text-token="body-sm">pg@mail</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="border-t border-secondary">
+        <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-sm font-body text-body-sm text-border-subtle">
+          <span data-design-text-token="body-sm">© 2026 SAMPLE PG. All rights reserved.</span>
+          <span data-design-text-token="body-sm">Boys &amp; Girls Separate Accommodation</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Book a Visit Modal -->
+  <div id="visit-modal" class="hidden fixed inset-0 z-50 bg-primary/50 flex items-center justify-center p-page-margin" role="dialog" aria-modal="true" aria-labelledby="visit-modal-title">
+    <div class="w-full max-w-md rounded border border-border-slate bg-surface p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h2 id="visit-modal-title" class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Book a Visit</h2>
+        <button type="button" onclick="closeVisitModal()" aria-label="Close modal" class="inline-flex items-center justify-center w-9 h-9 rounded border border-border-slate text-primary hover:bg-surface-alt">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Schedule a walkthrough at our Greater Noida or Dehradun branch.</p>
+      <form onsubmit="handleVisitSubmit(event)" class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="visit-name" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Full Name</label>
+          <input id="visit-name" type="text" required placeholder="Enter your name" class="rounded-sm border border-border-slate bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-accent focus:ring-accent">
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="visit-city" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Branch</label>
+            <select id="visit-city" class="rounded-sm border border-border-slate bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-accent focus:ring-accent">
+              <option>Greater Noida</option>
+              <option>Dehradun</option>
+            </select>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="visit-wing" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Wing</label>
+            <select id="visit-wing" class="rounded-sm border border-border-slate bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-accent focus:ring-accent">
+              <option>Boys Wing</option>
+              <option>Girls Wing</option>
+            </select>
+          </div>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="visit-phone" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Phone Number</label>
+          <input id="visit-phone" type="tel" required placeholder="98xxxxxxxx" class="rounded-sm border border-border-slate bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-accent focus:ring-accent">
+        </div>
+        <button type="submit" class="w-full inline-flex items-center justify-center px-6 py-3 rounded bg-secondary text-on-secondary font-label text-label-lg hover:bg-accent transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Confirm Visit Request</span>
+        </button>
+      </form>
+      <p id="visit-success" class="hidden rounded-sm bg-surface-alt border border-border-subtle px-3 py-2 font-body text-body-sm text-secondary" data-design-text-token="body-sm">
+        Visit request noted! Our branch coordinator will call you shortly on your number.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    function toggleMobileNav() {
+      var nav = document.getElementById('mobile-nav');
+      if (nav) nav.classList.toggle('hidden');
+    }
+    function openVisitModal() {
+      var modal = document.getElementById('visit-modal');
+      var success = document.getElementById('visit-success');
+      if (success) success.classList.add('hidden');
+      if (modal) modal.classList.remove('hidden');
+    }
+    function closeVisitModal() {
+      var modal = document.getElementById('visit-modal');
+      if (modal) modal.classList.add('hidden');
+    }
+    function handleVisitSubmit(e) {
+      e.preventDefault();
+      var success = document.getElementById('visit-success');
+      if (success) success.classList.remove('hidden');
+    }
+    function filterReviews(cat) {
+      var btns = ['all', 'alpha1', 'alpha2', 'parent'];
+      btns.forEach(function (b) {
+        var el = document.getElementById('rev-filter-' + b);
+        if (!el) return;
+        el.className = (b === cat)
+          ? 'px-3.5 py-1.5 rounded-sm bg-secondary text-on-secondary font-label text-label-md'
+          : 'px-3.5 py-1.5 rounded-sm text-text-muted hover:text-primary font-label text-label-md';
+      });
+      document.querySelectorAll('.review-card').forEach(function (card) {
+        var cats = (card.getAttribute('data-category') || '').split(/\s+/);
+        card.classList.toggle('hidden', cat !== 'all' && cats.indexOf(cat) === -1);
+      });
+    }
+    function addSampleReview(e) {
+      e.preventDefault();
+      var name = document.getElementById('rev-name').value.trim();
+      var branch = document.getElementById('rev-branch').value;
+      var role = document.getElementById('rev-role').value.trim();
+      var text = document.getElementById('rev-text').value.trim();
+      if (!name || !text) return;
+      var branchLabel = branch === 'alpha1' ? 'ALPHA 1' : 'ALPHA 2';
+      var grid = document.getElementById('reviews-grid');
+      var card = document.createElement('article');
+      card.setAttribute('data-category', branch);
+      card.className = 'review-card h-full rounded border border-border-slate bg-surface p-gutter-lg flex flex-col justify-between gap-gutter-md';
+      card.innerHTML =
+        '<div class="flex flex-col gap-gutter-sm">' +
+          '<div class="flex items-center justify-between">' +
+            '<span class="px-2.5 py-1 rounded-full bg-surface-alt border border-border-subtle text-secondary font-label text-label-sm"></span>' +
+            '<span class="font-label text-label-sm text-accent">5.0 ★</span>' +
+          '</div>' +
+          '<p class="font-body text-body-md text-text-muted"></p>' +
+        '</div>' +
+        '<footer class="pt-gutter-sm border-t border-border-slate flex items-center justify-between">' +
+          '<div><div class="font-title text-title-md text-on-surface"></div><div class="font-body text-body-sm text-text-muted">New Resident Preview</div></div>' +
+          '<span class="font-label text-label-sm text-success">Preview</span>' +
+        '</footer>';
+      card.querySelector('span').textContent = branchLabel + ' • ' + role;
+      card.querySelector('p').textContent = '“' + text + '”';
+      card.querySelector('.font-title').textContent = name;
+      grid.prepend(card);
+      filterReviews('all');
+      e.target.reset();
+      var msg = document.getElementById('rev-added-msg');
+      if (msg) msg.classList.remove('hidden');
+    }
+  </script>
+  <script src="../assets/js/animations.js"></script>
+
+</body></html>
