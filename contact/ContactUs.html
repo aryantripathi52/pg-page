@@ -102,7 +102,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <!-- Persistent Sticky Top Navbar -->
     <header class="sticky top-0 z-40 bg-surface border-b border-border-slate">
-      <div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+      <div class="max-w-7xl mx-auto px-4 sm:px-page-margin h-16 sm:h-20 flex items-center justify-between gap-gutter-sm sm:gap-gutter-md">
         <a href="../home/Home.html" class="flex items-center gap-gutter-sm shrink-0">
           <div class="w-10 h-10 rounded-sm bg-secondary text-on-secondary flex items-center justify-center">
             <span class="material-symbols-outlined text-title-lg" aria-hidden="true">apartment</span>
@@ -133,14 +133,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
       </div>
 
-      <div id="mobile-nav" class="hidden lg:hidden border-t border-border-slate bg-surface px-page-margin py-gutter-md">
-        <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-sm">
-          <a href="../home/Home.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2" data-design-text-token="label-lg">Home</a>
-          <a href="../about-us/AboutUs.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2" data-design-text-token="label-lg">About Us</a>
-          <a href="../services-amenities/ServicesAndAmenities.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2" data-design-text-token="label-lg">Services</a>
-          <a href="../rooms-gallery/RoomsAndGallery.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2" data-design-text-token="label-lg">Rooms &amp; Meals</a>
-          <a href="../reviews/Reviews.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2" data-design-text-token="label-lg">Reviews</a>
-          <a href="../contact/ContactUs.html" aria-current="page" class="font-label text-label-lg text-secondary py-2" data-design-text-token="label-lg">Contact</a>
+      <div id="mobile-nav" class="hidden lg:hidden border-t border-border-slate bg-surface px-4 sm:px-page-margin py-gutter-md">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-1">
+          <a href="../home/Home.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2.5 px-2 rounded-sm" data-design-text-token="label-lg">Home</a>
+          <a href="../about-us/AboutUs.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2.5 px-2 rounded-sm" data-design-text-token="label-lg">About Us</a>
+          <a href="../services-amenities/ServicesAndAmenities.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2.5 px-2 rounded-sm" data-design-text-token="label-lg">Services</a>
+          <a href="../rooms-gallery/RoomsAndGallery.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2.5 px-2 rounded-sm" data-design-text-token="label-lg">Rooms &amp; Meals</a>
+          <a href="../reviews/Reviews.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2.5 px-2 rounded-sm" data-design-text-token="label-lg">Reviews</a>
+          <a href="../contact/ContactUs.html" aria-current="page" class="font-label text-label-lg text-secondary py-2.5 px-2 rounded-sm bg-surface-alt" data-design-text-token="label-lg">Contact</a>
         </nav>
       </div>
     </header>
@@ -170,48 +170,48 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <p class="font-body text-body-sm text-text-muted">Tap any channel below for instant chat, video tours, or direct calls.</p>
             </div>
 
-            <div class="flex flex-wrap items-center gap-gutter-sm" aria-label="Social Media Panel">
+            <div class="grid grid-cols-5 sm:flex sm:flex-wrap items-center gap-1.5 sm:gap-gutter-sm w-full md:w-auto" aria-label="Social Media Panel">
               <!-- Instagram -->
-              <a href="#social-instagram" title="Instagram" class="pg-interactive-card inline-flex items-center gap-2 px-4 py-2.5 rounded border border-border-slate bg-surface text-primary hover:border-pink-500 hover:text-pink-600 transition-colors duration-state-change">
+              <a href="#social-instagram" title="Instagram" class="pg-interactive-card flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 px-1.5 py-2.5 sm:px-4 sm:py-2.5 rounded border border-border-slate bg-surface text-primary hover:border-pink-500 hover:text-pink-600 transition-colors duration-state-change">
                 <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
                   <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
                   <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
                 </svg>
-                <span class="font-label text-label-md">Instagram</span>
+                <span class="font-label text-[10px] sm:text-label-md leading-tight">Insta</span>
               </a>
 
               <!-- WhatsApp -->
-              <a href="https://wa.me/919800000000" target="_blank" rel="noopener noreferrer" title="WhatsApp" class="pg-interactive-card inline-flex items-center gap-2 px-4 py-2.5 rounded border border-border-slate bg-surface text-primary hover:border-emerald-600 hover:text-emerald-700 transition-colors duration-state-change">
+              <a href="https://wa.me/919800000000" target="_blank" rel="noopener noreferrer" title="WhatsApp" class="pg-interactive-card flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 px-1.5 py-2.5 sm:px-4 sm:py-2.5 rounded border border-border-slate bg-surface text-primary hover:border-emerald-600 hover:text-emerald-700 transition-colors duration-state-change">
                 <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
                 </svg>
-                <span class="font-label text-label-md">WhatsApp</span>
+                <span class="font-label text-[10px] sm:text-label-md leading-tight">WhatsApp</span>
               </a>
 
               <!-- Phone -->
-              <a href="tel:+919800000000" title="Call Phone" class="pg-interactive-card inline-flex items-center gap-2 px-4 py-2.5 rounded border border-border-slate bg-surface text-primary hover:border-accent hover:text-accent transition-colors duration-state-change">
+              <a href="tel:+919800000000" title="Call Phone" class="pg-interactive-card flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 px-1.5 py-2.5 sm:px-4 sm:py-2.5 rounded border border-border-slate bg-surface text-primary hover:border-accent hover:text-accent transition-colors duration-state-change">
                 <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
                 </svg>
-                <span class="font-label text-label-md">Phone</span>
+                <span class="font-label text-[10px] sm:text-label-md leading-tight">Phone</span>
               </a>
 
               <!-- YouTube -->
-              <a href="#social-youtube" title="YouTube" class="pg-interactive-card inline-flex items-center gap-2 px-4 py-2.5 rounded border border-border-slate bg-surface text-primary hover:border-red-600 hover:text-red-600 transition-colors duration-state-change">
+              <a href="#social-youtube" title="YouTube" class="pg-interactive-card flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 px-1.5 py-2.5 sm:px-4 sm:py-2.5 rounded border border-border-slate bg-surface text-primary hover:border-red-600 hover:text-red-600 transition-colors duration-state-change">
                 <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
                   <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="currentColor" stroke="none"></polygon>
                 </svg>
-                <span class="font-label text-label-md">YouTube</span>
+                <span class="font-label text-[10px] sm:text-label-md leading-tight">YouTube</span>
               </a>
 
               <!-- Facebook -->
-              <a href="#social-facebook" title="Facebook" class="pg-interactive-card inline-flex items-center gap-2 px-4 py-2.5 rounded border border-border-slate bg-surface text-primary hover:border-blue-600 hover:text-blue-700 transition-colors duration-state-change">
+              <a href="#social-facebook" title="Facebook" class="pg-interactive-card flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 px-1.5 py-2.5 sm:px-4 sm:py-2.5 rounded border border-border-slate bg-surface text-primary hover:border-blue-600 hover:text-blue-700 transition-colors duration-state-change">
                 <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
                 </svg>
-                <span class="font-label text-label-md">Facebook</span>
+                <span class="font-label text-[10px] sm:text-label-md leading-tight">Facebook</span>
               </a>
             </div>
           </div>
@@ -397,8 +397,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </div>
 
   <!-- Book a Visit Modal -->
-  <div id="visit-modal" class="hidden fixed inset-0 z-50 bg-primary/50 flex items-center justify-center p-page-margin" role="dialog" aria-modal="true" aria-labelledby="visit-modal-title">
-    <div class="w-full max-w-md rounded border border-border-slate bg-surface p-gutter-lg flex flex-col gap-gutter-md">
+  <div id="visit-modal" class="hidden fixed inset-0 z-50 bg-primary/50 flex items-center justify-center p-4 sm:p-page-margin" role="dialog" aria-modal="true" aria-labelledby="visit-modal-title">
+    <div class="w-full max-w-md max-h-[90vh] overflow-y-auto rounded border border-border-slate bg-surface p-5 sm:p-gutter-lg flex flex-col gap-gutter-md">
       <div class="flex items-center justify-between">
         <h2 id="visit-modal-title" class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Book a Visit</h2>
         <button type="button" onclick="closeVisitModal()" aria-label="Close modal" class="inline-flex items-center justify-center w-9 h-9 rounded border border-border-slate text-primary hover:bg-surface-alt">

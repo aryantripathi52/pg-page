@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head> 
    <meta charset="UTF-8"> 
    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-   <title>Home — Maa Jagdamba PG</title> 
+   <title>Home — SAMPLE PG</title> 
    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script> 
    <script id="tailwind-config">/** @type {import('tailwindcss').Config} */ 
  globalThis.tailwind = globalThis.tailwind || {}; 
@@ -98,11 +98,11 @@
    <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style> 
  </head> 
  <body class="bg-surface text-on-surface font-body antialiased"> 
-   <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen"> 
+   <div class="min-h-screen flex flex-col"> 
   
      <!-- Persistent Sticky Top Navbar --> 
      <header class="sticky top-0 z-40 bg-surface border-b border-border-slate"> 
-       <div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-md"> 
+       <div class="max-w-7xl mx-auto px-4 sm:px-page-margin h-16 sm:h-20 flex items-center justify-between gap-gutter-sm sm:gap-gutter-md"> 
          <!-- Brand Logo --> 
          <a href="home/Home.html" class="flex items-center gap-gutter-sm shrink-0"> 
            <div class="w-10 h-10 rounded-sm bg-secondary text-on-secondary flex items-center justify-center"> 
@@ -139,14 +139,14 @@
        </div> 
   
        <!-- Mobile Navigation Drawer --> 
-       <div id="mobile-nav" class="hidden lg:hidden border-t border-border-slate bg-surface px-page-margin py-gutter-md"> 
-         <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-sm"> 
-           <a href="home/Home.html" aria-current="page" class="font-label text-label-lg text-secondary py-2" data-design-text-token="label-lg">Home</a> 
-           <a href="about-us/AboutUs.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2" data-design-text-token="label-lg">About Us</a> 
-           <a href="services-amenities/ServicesAndAmenities.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2" data-design-text-token="label-lg">Services</a> 
-           <a href="rooms-gallery/RoomsAndGallery.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2" data-design-text-token="label-lg">Rooms &amp; Meals</a> 
-           <a href="reviews/Reviews.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2" data-design-text-token="label-lg">Reviews</a> 
-           <a href="contact/ContactUs.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2" data-design-text-token="label-lg">Contact</a> 
+       <div id="mobile-nav" class="hidden lg:hidden border-t border-border-slate bg-surface px-4 sm:px-page-margin py-gutter-md"> 
+         <nav aria-label="Mobile Navigation" class="flex flex-col gap-1"> 
+           <a href="home/Home.html" aria-current="page" class="font-label text-label-lg text-secondary py-2.5 px-2 rounded-sm bg-surface-alt" data-design-text-token="label-lg">Home</a> 
+           <a href="about-us/AboutUs.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2.5 px-2 rounded-sm" data-design-text-token="label-lg">About Us</a> 
+           <a href="services-amenities/ServicesAndAmenities.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2.5 px-2 rounded-sm" data-design-text-token="label-lg">Services</a> 
+           <a href="rooms-gallery/RoomsAndGallery.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2.5 px-2 rounded-sm" data-design-text-token="label-lg">Rooms &amp; Meals</a> 
+           <a href="reviews/Reviews.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2.5 px-2 rounded-sm" data-design-text-token="label-lg">Reviews</a> 
+           <a href="contact/ContactUs.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2.5 px-2 rounded-sm" data-design-text-token="label-lg">Contact</a> 
          </nav> 
        </div> 
      </header> 
@@ -183,29 +183,28 @@
              </p> 
   
              <!-- Dual CTA Buttons --> 
-             <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs"> 
+             <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-3 sm:gap-gutter-md pt-gutter-xs w-full sm:w-auto"> 
                <!-- COMPONENT: button-primary --> 
-               <a href="rooms-gallery/RoomsAndGallery.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-secondary text-on-secondary font-label text-label-lg hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change"> 
+               <a href="rooms-gallery/RoomsAndGallery.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-4 sm:px-6 py-3 rounded bg-secondary text-on-secondary font-label text-label-lg hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change text-center"> 
                  <span data-design-text-token="label-lg">Explore Rooms</span> 
                </a> 
   
                <!-- COMPONENT: button-secondary --> 
-               <a href="contact/ContactUs.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded border border-primary bg-surface text-primary font-label text-label-lg hover:bg-surface-alt hover:border-accent hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change"> 
+               <a href="contact/ContactUs.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-4 sm:px-6 py-3 rounded border border-primary bg-surface text-primary font-label text-label-lg hover:bg-surface-alt hover:border-accent hover:text-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change text-center"> 
                  <span data-design-text-token="label-lg">Contact Us</span> 
                </a> 
              </div> 
 
              <!-- Developer Watermark -->
-             <div class="pt-gutter-sm flex flex-wrap items-center gap-gutter-sm text-text-muted/80 font-label text-label-sm select-none">
-               <span class="uppercase tracking-wider text-[11px] font-semibold text-text-muted/70">Developed by</span>
-               <a href="https://www.instagram.com/4ryan.web?utm_source=ig_web_button_share_sheet&amp;hvrq=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-alt/80 border border-border-subtle text-text-muted hover:text-accent hover:border-accent transition-colors duration-state-change">
-                 <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-                 <span>Aryan Tripathi (@4ryan.web)</span>
+             <div class="mt-1 w-full sm:w-auto rounded border border-secondary/30 bg-gradient-to-r from-surface-alt via-surface-container/70 to-surface-alt px-3.5 py-2.5 flex flex-wrap items-center gap-2 shadow-sm">
+               <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-sm bg-primary text-on-primary uppercase tracking-wider text-[10px] font-bold">Developed by</span>
+               <a href="https://www.instagram.com/4ryan.web?utm_source=ig_web_button_share_sheet&amp;hvrq=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface border border-secondary/30 text-primary font-label text-label-sm font-semibold shadow-sm hover:border-pink-500 hover:text-pink-600 transition-colors duration-state-change">
+                 <svg class="w-4 h-4 shrink-0 text-pink-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                 <span>Aryan Tripathi <span class="text-secondary">@4ryan.web</span></span>
                </a>
-               <span aria-hidden="true" class="text-border-slate">•</span>
-               <a href="https://www.instagram.com/thecodecrush1/?utm_source=ig_web_button_share_sheet" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-alt/80 border border-border-subtle text-text-muted hover:text-accent hover:border-accent transition-colors duration-state-change">
-                 <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
-                 <span>Kalendra Yadav (@thecodecrush1)</span>
+               <a href="https://www.instagram.com/thecodecrush1/?utm_source=ig_web_button_share_sheet" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface border border-secondary/30 text-primary font-label text-label-sm font-semibold shadow-sm hover:border-pink-500 hover:text-pink-600 transition-colors duration-state-change">
+                 <svg class="w-4 h-4 shrink-0 text-pink-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                 <span>Kalendra Yadav <span class="text-secondary">@thecodecrush1</span></span>
                </a>
              </div>
            </div> 
@@ -213,7 +212,7 @@
            <!-- Right Column: Architectural / Room Visual Frame --> 
            <div class="lg:col-span-6"> 
              <div data-pg-parallax class="rounded border border-border-slate bg-surface-alt p-gutter-md flex flex-col gap-gutter-md"> 
-               <img src="assets/images/hero-bedroom.jpg" alt="Bright, modern furnished twin-sharing bedroom at Maa Jagdamba PG" class="w-full h-80 md:h-96 object-cover rounded-sm"> 
+               <img src="assets/images/hero-bedroom.jpg" alt="Bright, modern furnished twin-sharing bedroom at SAMPLE PG" class="w-full h-56 sm:h-80 md:h-96 object-cover rounded-sm"> 
                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm"> 
                  <div class="rounded-sm bg-surface border border-border-subtle px-gutter-md py-gutter-sm flex items-center gap-gutter-sm"> 
                    <span class="material-symbols-outlined text-title-lg text-accent" aria-hidden="true">verified_user</span> 
@@ -307,29 +306,29 @@
 
          <div class="pg-marquee" aria-label="Infinite PG photo gallery">
            <div class="pg-marquee-track" data-pg-clone="true">
-             <div class="pg-marquee-card w-72 sm:w-80 shrink-0 rounded border border-border-slate bg-surface p-3 flex flex-col gap-2">
-               <div class="pg-img-zoom rounded-sm"><img src="assets/images/hero-bedroom.jpg" alt="Twin sharing study bedroom" class="w-full h-48 object-cover rounded-sm"></div>
+             <div class="pg-marquee-card w-64 sm:w-80 shrink-0 rounded border border-border-slate bg-surface p-2.5 sm:p-3 flex flex-col gap-2">
+               <div class="pg-img-zoom rounded-sm"><img src="assets/images/hero-bedroom.jpg" alt="Twin sharing study bedroom" class="w-full h-40 sm:h-48 object-cover rounded-sm"></div>
                <div class="flex items-center justify-between px-1">
                  <span class="font-label text-label-md text-on-surface">Twin Study Bedroom</span>
                  <span class="font-label text-label-sm text-text-muted">Furnished</span>
                </div>
              </div>
-             <div class="pg-marquee-card w-72 sm:w-80 shrink-0 rounded border border-border-slate bg-surface p-3 flex flex-col gap-2">
-               <div class="pg-img-zoom rounded-sm"><img src="assets/images/about-dining-lounge.jpg" alt="Common dining hall and lounge" class="w-full h-48 object-cover rounded-sm"></div>
+             <div class="pg-marquee-card w-64 sm:w-80 shrink-0 rounded border border-border-slate bg-surface p-2.5 sm:p-3 flex flex-col gap-2">
+               <div class="pg-img-zoom rounded-sm"><img src="assets/images/about-dining-lounge.jpg" alt="Common dining hall and lounge" class="w-full h-40 sm:h-48 object-cover rounded-sm"></div>
                <div class="flex items-center justify-between px-1">
                  <span class="font-label text-label-md text-on-surface">Dining &amp; Lounge Area</span>
                  <span class="font-label text-label-sm text-text-muted">3 Meals/Day</span>
                </div>
              </div>
-             <div class="pg-marquee-card w-72 sm:w-80 shrink-0 rounded border border-border-slate bg-surface p-3 flex flex-col gap-2">
-               <div class="pg-img-zoom rounded-sm"><img src="assets/images/branch-greater-noida.jpg" alt="ALPHA 1 Greater Noida branch exterior" class="w-full h-48 object-cover rounded-sm"></div>
+             <div class="pg-marquee-card w-64 sm:w-80 shrink-0 rounded border border-border-slate bg-surface p-2.5 sm:p-3 flex flex-col gap-2">
+               <div class="pg-img-zoom rounded-sm"><img src="assets/images/branch-greater-noida.jpg" alt="ALPHA 1 Greater Noida branch exterior" class="w-full h-40 sm:h-48 object-cover rounded-sm"></div>
                <div class="flex items-center justify-between px-1">
                  <span class="font-label text-label-md text-on-surface">ALPHA 1 • Greater Noida</span>
                  <span class="font-label text-label-sm text-text-muted">24/7 Security</span>
                </div>
              </div>
-             <div class="pg-marquee-card w-72 sm:w-80 shrink-0 rounded border border-border-slate bg-surface p-3 flex flex-col gap-2">
-               <div class="pg-img-zoom rounded-sm"><img src="assets/images/branch-dehradun.jpg" alt="ALPHA 2 Dehradun branch exterior" class="w-full h-48 object-cover rounded-sm"></div>
+             <div class="pg-marquee-card w-64 sm:w-80 shrink-0 rounded border border-border-slate bg-surface p-2.5 sm:p-3 flex flex-col gap-2">
+               <div class="pg-img-zoom rounded-sm"><img src="assets/images/branch-dehradun.jpg" alt="ALPHA 2 Dehradun branch exterior" class="w-full h-40 sm:h-48 object-cover rounded-sm"></div>
                <div class="flex items-center justify-between px-1">
                  <span class="font-label text-label-md text-on-surface">ALPHA 2 • Dehradun</span>
                  <span class="font-label text-label-sm text-text-muted">Calm Campus</span>
@@ -354,7 +353,7 @@
              <!-- COMPONENT: card-action --> 
              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded border border-border-slate bg-surface p-gutter-lg flex flex-col justify-between gap-gutter-lg hover:border-accent transition-colors duration-state-change ease-state-change"> 
                <div class="flex flex-col gap-gutter-md"> 
-                 <img src="assets/images/branch-greater-noida.jpg" alt="Maa Jagdamba PG Greater Noida Branch exterior" class="w-full h-56 object-cover rounded-sm"> 
+                 <img src="assets/images/branch-greater-noida.jpg" alt="SAMPLE PG Greater Noida Branch exterior" class="w-full h-48 sm:h-56 object-cover rounded-sm"> 
                 <header class="flex flex-wrap items-start justify-between gap-gutter-sm">
                   <div class="flex flex-col gap-gutter-xs">
                     <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">ALPHA 1</h3>
@@ -389,7 +388,7 @@
             <!-- COMPONENT: card-action -->
             <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded border border-border-slate bg-surface p-gutter-lg flex flex-col justify-between gap-gutter-lg hover:border-accent transition-colors duration-state-change ease-state-change">
               <div class="flex flex-col gap-gutter-md">
-                <img src="assets/images/branch-dehradun.jpg" alt="Maa Jagdamba PG Dehradun Branch exterior" class="w-full h-56 object-cover rounded-sm">
+                <img src="assets/images/branch-dehradun.jpg" alt="SAMPLE PG Dehradun Branch exterior" class="w-full h-48 sm:h-56 object-cover rounded-sm">
                 <header class="flex flex-wrap items-start justify-between gap-gutter-sm">
                   <div class="flex flex-col gap-gutter-xs">
                     <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">ALPHA 2</h3>
@@ -423,7 +422,7 @@
         </div> 
        </section> 
   
-       <!-- 4. Why Choose Maa Jagdamba PG --> 
+       <!-- 4. Why Choose SAMPLE PG --> 
        <section class="bg-surface-alt border-t border-border-slate py-section-sm md:py-section-lg"> 
          <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl"> 
            <div class="flex flex-col gap-gutter-xs max-w-prose"> 
@@ -531,7 +530,7 @@
   
        <div class="border-t border-secondary"> 
          <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-sm font-body text-body-sm text-border-subtle"> 
-           <span data-design-text-token="body-sm">© 2026 Maa Jagdamba PG. All rights reserved.</span> 
+           <span data-design-text-token="body-sm">© 2026 SAMPLE PG. All rights reserved.</span> 
            <span data-design-text-token="body-sm">Boys &amp; Girls Separate Accommodation</span> 
          </div> 
        </div> 
@@ -540,8 +539,8 @@
    </div> 
   
    <!-- Book a Visit Modal --> 
-   <div id="visit-modal" class="hidden fixed inset-0 z-50 bg-primary/50 flex items-center justify-center p-page-margin" role="dialog" aria-modal="true" aria-labelledby="visit-modal-title"> 
-     <div class="w-full max-w-md rounded border border-border-slate bg-surface p-gutter-lg flex flex-col gap-gutter-md"> 
+   <div id="visit-modal" class="hidden fixed inset-0 z-50 bg-primary/50 flex items-center justify-center p-4 sm:p-page-margin" role="dialog" aria-modal="true" aria-labelledby="visit-modal-title"> 
+     <div class="w-full max-w-md max-h-[90vh] overflow-y-auto rounded border border-border-slate bg-surface p-5 sm:p-gutter-lg flex flex-col gap-gutter-md"> 
        <div class="flex items-center justify-between"> 
          <h2 id="visit-modal-title" class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Book a Visit</h2> 
          <button type="button" onclick="closeVisitModal()" aria-label="Close modal" class="inline-flex items-center justify-center w-9 h-9 rounded border border-border-slate text-primary hover:bg-surface-alt"> 
