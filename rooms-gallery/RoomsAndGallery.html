@@ -1,7 +1,19 @@
 <!DOCTYPE html><html lang="en"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Rooms, Meals &amp; Tour — SAMPLE PG</title>
+  <title>Rooms, Meals &amp; Photo Tour — Maa Jagdamba PG</title>
+  <meta name="description" content="Explore Single, Twin, and Triple sharing rooms, homely meals, residence photo tour, house guidelines, and FAQs at Maa Jagdamba PG in Greater Noida and Dehradun.">
+  <link rel="canonical" href="https://samplepg.vercel.app/rooms-gallery/RoomsAndGallery.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Maa Jagdamba PG">
+  <meta property="og:title" content="Rooms, Meals &amp; Photo Tour — Maa Jagdamba PG">
+  <meta property="og:description" content="Compare single, twin, and triple sharing furnished rooms, meals, house guidelines, and residence photos.">
+  <meta property="og:url" content="https://samplepg.vercel.app/rooms-gallery/RoomsAndGallery.html">
+  <meta property="og:image" content="https://samplepg.vercel.app/assets/images/og-share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rooms, Meals &amp; Photo Tour — Maa Jagdamba PG">
+  <meta name="twitter:description" content="Single, twin, and triple sharing PG rooms, homely dining, and photo tour.">
+  <meta name="twitter:image" content="https://samplepg.vercel.app/assets/images/og-share.jpg">
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
 globalThis.tailwind = globalThis.tailwind || {};
@@ -103,23 +115,23 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <!-- Persistent Sticky Top Navbar -->
     <header class="sticky top-0 z-40 bg-surface border-b border-border-slate">
       <div class="max-w-7xl mx-auto px-4 sm:px-page-margin h-16 sm:h-20 flex items-center justify-between gap-gutter-sm sm:gap-gutter-md">
-        <a href="../home/Home.html" class="flex items-center gap-gutter-sm shrink-0">
+        <a href="/" class="flex items-center gap-gutter-sm shrink-0">
           <div class="w-10 h-10 rounded-sm bg-secondary text-on-secondary flex items-center justify-center">
             <span class="material-symbols-outlined text-title-lg" aria-hidden="true">apartment</span>
           </div>
           <div class="flex flex-col">
-            <span class="font-headline text-title-md text-primary leading-tight" data-design-text-token="title-md">SAMPLE PG</span>
-            <span class="hidden sm:block font-label text-label-sm text-text-muted" data-design-text-token="label-sm">Greater Noida</span>
+            <span class="font-headline text-title-md text-primary leading-tight" data-design-text-token="title-md">Maa Jagdamba PG</span>
+            <span class="hidden sm:block font-label text-label-sm text-text-muted" data-design-text-token="label-sm">Greater Noida &amp; Dehradun</span>
           </div>
         </a>
 
         <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-xl">
-          <a href="../home/Home.html" class="font-label text-label-lg text-text-muted hover:text-accent transition-colors duration-state-change py-1" data-design-text-token="label-lg">Home</a>
-          <a href="../about-us/AboutUs.html" class="font-label text-label-lg text-text-muted hover:text-accent transition-colors duration-state-change py-1" data-design-text-token="label-lg">About Us</a>
-          <a href="../services-amenities/ServicesAndAmenities.html" class="font-label text-label-lg text-text-muted hover:text-accent transition-colors duration-state-change py-1" data-design-text-token="label-lg">Services</a>
-          <a href="../rooms-gallery/RoomsAndGallery.html" aria-current="page" class="font-label text-label-lg text-secondary border-b-2 border-secondary py-1" data-design-text-token="label-lg">Rooms &amp; Meals</a>
-          <a href="../reviews/Reviews.html" class="font-label text-label-lg text-text-muted hover:text-accent transition-colors duration-state-change py-1" data-design-text-token="label-lg">Reviews</a>
-          <a href="../contact/ContactUs.html" class="font-label text-label-lg text-text-muted hover:text-accent transition-colors duration-state-change py-1" data-design-text-token="label-lg">Contact</a>
+          <a href="/" class="font-label text-label-lg text-text-muted hover:text-accent transition-colors duration-state-change py-1" data-design-text-token="label-lg">Home</a>
+          <a href="/about-us/AboutUs.html" class="font-label text-label-lg text-text-muted hover:text-accent transition-colors duration-state-change py-1" data-design-text-token="label-lg">About Us</a>
+          <a href="/services-amenities/ServicesAndAmenities.html" class="font-label text-label-lg text-text-muted hover:text-accent transition-colors duration-state-change py-1" data-design-text-token="label-lg">Services</a>
+          <a href="/rooms-gallery/RoomsAndGallery.html" aria-current="page" class="font-label text-label-lg text-secondary border-b-2 border-secondary py-1" data-design-text-token="label-lg">Rooms &amp; Meals</a>
+          <a href="/reviews/Reviews.html" class="font-label text-label-lg text-text-muted hover:text-accent transition-colors duration-state-change py-1" data-design-text-token="label-lg">Reviews</a>
+          <a href="/contact/ContactUs.html" class="font-label text-label-lg text-text-muted hover:text-accent transition-colors duration-state-change py-1" data-design-text-token="label-lg">Contact</a>
         </nav>
 
         <div class="flex items-center gap-gutter-sm shrink-0">
@@ -127,7 +139,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <span data-design-text-token="label-lg">Book a Visit</span>
           </button>
 
-          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" onclick="toggleMobileNav()" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-border-slate bg-surface text-primary hover:bg-surface-alt hover:border-accent hover:text-accent transition-colors duration-state-change">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav" onclick="toggleMobileNav()" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-border-slate bg-surface text-primary hover:bg-surface-alt hover:border-accent hover:text-accent transition-colors duration-state-change">
             <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
           </button>
         </div>
@@ -135,12 +147,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       <div id="mobile-nav" class="hidden lg:hidden border-t border-border-slate bg-surface px-4 sm:px-page-margin py-gutter-md">
         <nav aria-label="Mobile Navigation" class="flex flex-col gap-1">
-          <a href="../home/Home.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2.5 px-2 rounded-sm" data-design-text-token="label-lg">Home</a>
-          <a href="../about-us/AboutUs.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2.5 px-2 rounded-sm" data-design-text-token="label-lg">About Us</a>
-          <a href="../services-amenities/ServicesAndAmenities.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2.5 px-2 rounded-sm" data-design-text-token="label-lg">Services</a>
-          <a href="../rooms-gallery/RoomsAndGallery.html" aria-current="page" class="font-label text-label-lg text-secondary py-2.5 px-2 rounded-sm bg-surface-alt" data-design-text-token="label-lg">Rooms &amp; Meals</a>
-          <a href="../reviews/Reviews.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2.5 px-2 rounded-sm" data-design-text-token="label-lg">Reviews</a>
-          <a href="../contact/ContactUs.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2.5 px-2 rounded-sm" data-design-text-token="label-lg">Contact</a>
+          <a href="/" class="font-label text-label-lg text-text-muted hover:text-accent py-2.5 px-2 rounded-sm" data-design-text-token="label-lg">Home</a>
+          <a href="/about-us/AboutUs.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2.5 px-2 rounded-sm" data-design-text-token="label-lg">About Us</a>
+          <a href="/services-amenities/ServicesAndAmenities.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2.5 px-2 rounded-sm" data-design-text-token="label-lg">Services</a>
+          <a href="/rooms-gallery/RoomsAndGallery.html" aria-current="page" class="font-label text-label-lg text-secondary py-2.5 px-2 rounded-sm bg-surface-alt" data-design-text-token="label-lg">Rooms &amp; Meals</a>
+          <a href="/reviews/Reviews.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2.5 px-2 rounded-sm" data-design-text-token="label-lg">Reviews</a>
+          <a href="/contact/ContactUs.html" class="font-label text-label-lg text-text-muted hover:text-accent py-2.5 px-2 rounded-sm" data-design-text-token="label-lg">Contact</a>
         </nav>
       </div>
     </header>
@@ -149,17 +161,17 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       <!-- 1. Page Header & Interactive Detail Tabs -->
       <section class="bg-surface py-section-sm md:py-section-lg">
-        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-page-margin flex flex-col gap-gutter-xl">
           <div class="flex flex-col gap-gutter-sm max-w-prose">
             <span class="self-start inline-flex items-center gap-gutter-xs px-3.5 py-1.5 rounded-full bg-surface-alt border border-border-subtle text-secondary font-label text-label-sm">
               <span class="material-symbols-outlined text-body-sm text-accent" aria-hidden="true">bed</span>
-              <span data-design-text-token="label-sm">Sample Rooms, Tariff &amp; Dining</span>
+              <span data-design-text-token="label-sm">Rooms, Meals &amp; Residence Tour</span>
             </span>
             <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
-              Rooms, Weekly Meals &amp; Residence Tour
+              Rooms, Homely Meals &amp; Residence Tour
             </h1>
             <p class="font-body text-body-lg text-text-muted text-pretty" data-design-text-token="body-lg">
-              Explore room layouts, transparent monthly rent tiers, our 7-day home-cooked meal schedule, and house guidelines before booking a visit.
+              Compare room configurations, included meals, photos, and residence guidelines across our Greater Noida and Dehradun branches.
             </p>
           </div>
 
@@ -172,7 +184,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </button>
               <button type="button" role="tab" aria-selected="false" id="tab-btn-meals" onclick="switchDetailTab('meals')" class="inline-flex items-center justify-center gap-1.5 px-3 sm:px-4 py-2.5 rounded-sm text-text-muted hover:text-primary hover:bg-surface font-label text-label-md sm:text-label-lg transition-colors duration-state-change">
                 <span class="material-symbols-outlined text-title-md" aria-hidden="true">restaurant_menu</span>
-                <span>Meal Menu</span>
+                <span>Meals &amp; Dining</span>
               </button>
               <button type="button" role="tab" aria-selected="false" id="tab-btn-gallery" onclick="switchDetailTab('gallery')" class="inline-flex items-center justify-center gap-1.5 px-3 sm:px-4 py-2.5 rounded-sm text-text-muted hover:text-primary hover:bg-surface font-label text-label-md sm:text-label-lg transition-colors duration-state-change">
                 <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_library</span>
@@ -184,7 +196,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </button>
             </div>
 
-            <!-- Panel 1: Room Plans & Tariff -->
+            <!-- Panel 1: Room Plans -->
             <div id="tab-panel-rooms" role="tabpanel" aria-labelledby="tab-btn-rooms" class="flex flex-col gap-gutter-lg">
               <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
                 <!-- Single Room -->
@@ -192,20 +204,18 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                   <div class="flex flex-col gap-gutter-md">
                     <div class="flex items-start justify-between gap-gutter-sm">
                       <div>
-                        <h2 class="font-title text-title-lg text-on-surface">Single Private Room</h2>
-                        <p class="font-body text-body-sm text-text-muted">Best for final-year &amp; working professionals</p>
+                        <h2 class="font-title text-title-lg text-on-surface">Single Occupancy</h2>
+                        <p class="font-body text-body-sm text-text-muted">Private furnished room</p>
                       </div>
                       <span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-alt border border-border-subtle text-secondary font-label text-label-sm">1 Bed</span>
                     </div>
-                    <div class="rounded-sm bg-surface-alt border border-border-subtle p-gutter-md flex items-baseline justify-between">
-                      <span class="font-display text-headline-md text-secondary tabular-nums">₹12,500</span>
-                      <span class="font-label text-label-sm text-text-muted">/ month (all-inclusive)</span>
+                    <div class="rounded-sm bg-surface-alt border border-border-subtle p-gutter-md">
+                      <span class="font-label text-label-md text-secondary">[TODO: Add Single Occupancy monthly rent]</span>
                     </div>
                     <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-text-muted">
-                      <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span><span>Attached washroom &amp; balcony option</span></li>
-                      <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span><span>Study desk, ergonomic chair &amp; wardrobe</span></li>
-                      <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span><span>3 meals/day + evening tea included</span></li>
-                      <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span><span>High-speed Wi-Fi &amp; housekeeping</span></li>
+                      <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span><span>Dedicated study desk, chair &amp; wardrobe</span></li>
+                      <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span><span>Attached washroom &amp; balcony options</span></li>
+                      <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span><span>All 6 core amenities &amp; 3 meals included</span></li>
                     </ul>
                   </div>
                   <button type="button" onclick="openVisitModal()" class="w-full inline-flex items-center justify-center px-5 py-2.5 rounded border border-primary bg-surface text-primary font-label text-label-lg hover:bg-surface-alt hover:border-accent hover:text-accent transition-colors duration-state-change">Book Room Tour</button>
@@ -216,20 +226,18 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                   <div class="flex flex-col gap-gutter-md">
                     <div class="flex items-start justify-between gap-gutter-sm">
                       <div>
-                        <h2 class="font-title text-title-lg text-on-surface">Twin Sharing Room</h2>
-                        <p class="font-body text-body-sm text-text-muted">Balanced comfort &amp; value</p>
+                        <h2 class="font-title text-title-lg text-on-surface">Twin Sharing</h2>
+                        <p class="font-body text-body-sm text-text-muted">Balanced space &amp; value</p>
                       </div>
-                      <span class="inline-flex items-center px-3 py-1 rounded-full bg-secondary text-on-secondary font-label text-label-sm">Most Popular</span>
+                      <span class="inline-flex items-center px-3 py-1 rounded-full bg-secondary text-on-secondary font-label text-label-sm">Popular</span>
                     </div>
-                    <div class="rounded-sm bg-surface-alt border border-border-subtle p-gutter-md flex items-baseline justify-between">
-                      <span class="font-display text-headline-md text-secondary tabular-nums">₹8,500</span>
-                      <span class="font-label text-label-sm text-text-muted">/ bed / month</span>
+                    <div class="rounded-sm bg-surface-alt border border-border-subtle p-gutter-md">
+                      <span class="font-label text-label-md text-secondary">[TODO: Add Twin Sharing monthly rent]</span>
                     </div>
                     <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-text-muted">
-                      <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span><span>2 individual beds with storage drawers</span></li>
-                      <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span><span>2 dedicated study tables &amp; lockable almirahs</span></li>
-                      <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span><span>3 meals/day + laundry machine access</span></li>
-                      <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span><span>24/7 power backup &amp; RO water</span></li>
+                      <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span><span>Two separate beds, desks &amp; lockable almirahs</span></li>
+                      <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span><span>Spacious ventilated layout with natural light</span></li>
+                      <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span><span>All 6 core amenities &amp; 3 meals included</span></li>
                     </ul>
                   </div>
                   <button type="button" onclick="openVisitModal()" class="w-full inline-flex items-center justify-center px-5 py-2.5 rounded bg-secondary text-on-secondary font-label text-label-lg hover:bg-accent transition-colors duration-state-change">Book Room Tour</button>
@@ -240,20 +248,18 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                   <div class="flex flex-col gap-gutter-md">
                     <div class="flex items-start justify-between gap-gutter-sm">
                       <div>
-                        <h2 class="font-title text-title-lg text-on-surface">Triple Sharing Room</h2>
-                        <p class="font-body text-body-sm text-text-muted">Student-friendly budget plan</p>
+                        <h2 class="font-title text-title-lg text-on-surface">Triple Sharing</h2>
+                        <p class="font-body text-body-sm text-text-muted">Student-friendly budget</p>
                       </div>
                       <span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-alt border border-border-subtle text-secondary font-label text-label-sm">3 Beds</span>
                     </div>
-                    <div class="rounded-sm bg-surface-alt border border-border-subtle p-gutter-md flex items-baseline justify-between">
-                      <span class="font-display text-headline-md text-secondary tabular-nums">₹6,800</span>
-                      <span class="font-label text-label-sm text-text-muted">/ bed / month</span>
+                    <div class="rounded-sm bg-surface-alt border border-border-subtle p-gutter-md">
+                      <span class="font-label text-label-md text-secondary">[TODO: Add Triple Sharing monthly rent]</span>
                     </div>
                     <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-text-muted">
-                      <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span><span>Spacious corner room with natural light</span></li>
-                      <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span><span>Personal bed, cupboard &amp; study setup</span></li>
-                      <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span><span>3 meals/day + evening snacks included</span></li>
-                      <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span><span>Zero hidden maintenance charges</span></li>
+                      <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span><span>Individual bed, storage &amp; study setup</span></li>
+                      <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span><span>Ideal for college friends &amp; new arrivals</span></li>
+                      <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">check_circle</span><span>All 6 core amenities &amp; 3 meals included</span></li>
                     </ul>
                   </div>
                   <button type="button" onclick="openVisitModal()" class="w-full inline-flex items-center justify-center px-5 py-2.5 rounded border border-primary bg-surface text-primary font-label text-label-lg hover:bg-surface-alt hover:border-accent hover:text-accent transition-colors duration-state-change">Book Room Tour</button>
@@ -263,72 +269,60 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <div class="rounded border border-border-subtle bg-surface-alt p-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
                 <div class="flex items-center gap-gutter-sm">
                   <span class="material-symbols-outlined text-title-lg text-accent" aria-hidden="true">info</span>
-                  <p class="font-body text-body-sm text-text-muted">Sample tariff includes meals, Wi-Fi, housekeeping, and water. Refundable 1-month security deposit applies. AC rooms available at optional surcharge.</p>
+                  <p class="font-body text-body-sm text-text-muted">All room options are available in separate Boys and Girls wings. [TODO: Add security deposit &amp; AC/non-AC tariff notes.]</p>
                 </div>
-                <a href="../services-amenities/ServicesAndAmenities.html" class="font-label text-label-lg text-secondary hover:text-accent shrink-0">See all amenities →</a>
+                <a href="/services-amenities/ServicesAndAmenities.html" class="font-label text-label-lg text-secondary hover:text-accent shrink-0">See all amenities →</a>
               </div>
             </div>
 
-            <!-- Panel 2: Weekly Meal Menu -->
+            <!-- Panel 2: Meals & Dining -->
             <div id="tab-panel-meals" role="tabpanel" aria-labelledby="tab-btn-meals" class="hidden flex-col gap-gutter-lg">
-              <div class="sm:hidden flex items-center justify-between text-label-sm font-label text-accent bg-surface-alt border border-border-subtle rounded-sm px-3 py-2">
-                <span>Swipe table horizontally for full weekly menu</span>
-                <span class="material-symbols-outlined text-body-md" aria-hidden="true">swipe</span>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+                <article class="rounded border border-border-slate bg-surface p-gutter-lg flex flex-col gap-gutter-md">
+                  <h2 class="font-title text-title-lg text-on-surface">Daily Homely Meals</h2>
+                  <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-text-muted">
+                    <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">restaurant</span><span>Freshly prepared home-style breakfast, lunch, and dinner served daily.</span></li>
+                    <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">water_drop</span><span>Purified RO drinking water available on every floor.</span></li>
+                    <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">kitchen</span><span>Shared clean refrigerator access for daily essentials, fruits, and beverages.</span></li>
+                  </ul>
+                </article>
+                <article class="rounded border border-border-subtle bg-surface-alt p-gutter-lg flex flex-col gap-gutter-md">
+                  <h2 class="font-title text-title-lg text-on-surface">Meal Timings &amp; Weekly Menu</h2>
+                  <p class="font-body text-body-md text-text-muted"><strong>[TODO: Add exact breakfast, lunch, and dinner timings, weekly menu items, and tiffin availability.]</strong></p>
+                  <a href="/contact/ContactUs.html" class="self-start font-label text-label-lg text-secondary hover:text-accent">Ask about meal plans →</a>
+                </article>
               </div>
-              <div class="rounded border border-border-slate bg-surface overflow-x-auto">
-                <table class="w-full min-w-[640px] text-left border-collapse">
-                  <thead>
-                    <tr class="bg-surface-alt border-b border-border-slate font-label text-label-md text-primary">
-                      <th class="px-4 py-3">Day</th>
-                      <th class="px-4 py-3">Breakfast (7:30–9:30 AM)</th>
-                      <th class="px-4 py-3">Lunch (12:30–2:30 PM)</th>
-                      <th class="px-4 py-3">Evening Tea</th>
-                      <th class="px-4 py-3">Dinner (8:00–9:45 PM)</th>
-                    </tr>
-                  </thead>
-                  <tbody class="divide-y divide-border-slate font-body text-body-sm text-text-muted">
-                    <tr><td class="px-4 py-3 font-label text-on-surface">Monday</td><td class="px-4 py-3">Aloo Paratha, Curd &amp; Tea</td><td class="px-4 py-3">Rajma, Jeera Rice, Roti &amp; Salad</td><td class="px-4 py-3">Masala Tea &amp; Biscuits</td><td class="px-4 py-3">Mix Veg, Dal Tadka &amp; Roti</td></tr>
-                    <tr><td class="px-4 py-3 font-label text-on-surface">Tuesday</td><td class="px-4 py-3">Poha, Sprouts &amp; Milk/Tea</td><td class="px-4 py-3">Kadhi Pakora, Rice &amp; Bhindi</td><td class="px-4 py-3">Tea &amp; Roasted Chana</td><td class="px-4 py-3">Aloo Gobhi, Dal Fry &amp; Roti</td></tr>
-                    <tr><td class="px-4 py-3 font-label text-on-surface">Wednesday</td><td class="px-4 py-3">Paneer Sandwich &amp; Coffee/Tea</td><td class="px-4 py-3">Chole, Rice, Raita &amp; Roti</td><td class="px-4 py-3">Tea &amp; Samosa</td><td class="px-4 py-3">Matar Paneer, Dal &amp; Roti</td></tr>
-                    <tr><td class="px-4 py-3 font-label text-on-surface">Thursday</td><td class="px-4 py-3">Idli Sambar &amp; Coconut Chutney</td><td class="px-4 py-3">Dal Makhani, Pulao &amp; Salad</td><td class="px-4 py-3">Masala Tea &amp; Rusks</td><td class="px-4 py-3">Lauki Chana, Yellow Dal &amp; Roti</td></tr>
-                    <tr><td class="px-4 py-3 font-label text-on-surface">Friday</td><td class="px-4 py-3">Gobhi Paratha, Butter &amp; Tea</td><td class="px-4 py-3">Kala Chana, Rice, Aloo Jeera</td><td class="px-4 py-3">Tea &amp; Bread Pakora</td><td class="px-4 py-3">Palak Paneer, Dal &amp; Roti</td></tr>
-                    <tr><td class="px-4 py-3 font-label text-on-surface">Saturday</td><td class="px-4 py-3">Daliya / Veg Upma &amp; Tea</td><td class="px-4 py-3">Moong Dal Khichdi, Curd &amp; Papad</td><td class="px-4 py-3">Tea &amp; Biscuits</td><td class="px-4 py-3">Shahi Paneer, Naan/Roti &amp; Kheer</td></tr>
-                    <tr><td class="px-4 py-3 font-label text-on-surface">Sunday</td><td class="px-4 py-3">Chole Bhature &amp; Lassi/Tea</td><td class="px-4 py-3">Veg Biryani, Boondi Raita</td><td class="px-4 py-3">Tea &amp; Light Snacks</td><td class="px-4 py-3">Seasonal Sabzi, Dal Tadka &amp; Roti</td></tr>
-                  </tbody>
-                </table>
-              </div>
-              <p class="font-body text-body-sm text-text-muted">Packed tiffin boxes are available for morning college/office commuters upon request with the kitchen warden.</p>
             </div>
 
             <!-- Panel 3: Photo Tour -->
             <div id="tab-panel-gallery" role="tabpanel" aria-labelledby="tab-btn-gallery" class="hidden flex-col gap-gutter-lg">
               <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
                 <figure class="rounded border border-border-slate bg-surface p-gutter-md flex flex-col gap-gutter-sm">
-                  <img src="../assets/images/hero-bedroom.jpg" alt="Twin sharing bedroom with study desks" class="w-full h-64 object-cover rounded-sm">
+                  <img src="/assets/images/hero-bedroom.webp" width="1152" height="864" loading="lazy" decoding="async" alt="Twin-sharing furnished bedroom with study desks at Maa Jagdamba PG" class="w-full h-56 sm:h-64 object-cover rounded-sm">
                   <figcaption class="flex items-center justify-between">
                     <span class="font-title text-title-md text-on-surface">Twin-Sharing Study Bedroom</span>
-                    <span class="font-label text-label-sm text-text-muted">ALPHA 1 &amp; ALPHA 2</span>
+                    <span class="font-label text-label-sm text-text-muted">Greater Noida &amp; Dehradun</span>
                   </figcaption>
                 </figure>
                 <figure class="rounded border border-border-slate bg-surface p-gutter-md flex flex-col gap-gutter-sm">
-                  <img src="../assets/images/about-dining-lounge.jpg" alt="Clean dining hall and common lounge" class="w-full h-64 object-cover rounded-sm">
+                  <img src="/assets/images/about-dining-lounge.webp" width="1152" height="864" loading="lazy" decoding="async" alt="Clean dining hall and common study lounge at Maa Jagdamba PG" class="w-full h-56 sm:h-64 object-cover rounded-sm">
                   <figcaption class="flex items-center justify-between">
                     <span class="font-title text-title-md text-on-surface">Dining Hall &amp; Study Lounge</span>
                     <span class="font-label text-label-sm text-text-muted">Daily Homely Meals</span>
                   </figcaption>
                 </figure>
                 <figure class="rounded border border-border-slate bg-surface p-gutter-md flex flex-col gap-gutter-sm">
-                  <img src="../assets/images/branch-greater-noida.jpg" alt="ALPHA 1 Greater Noida building facade" class="w-full h-64 object-cover rounded-sm">
+                  <img src="/assets/images/branch-greater-noida.webp" width="1344" height="756" loading="lazy" decoding="async" alt="Maa Jagdamba PG Greater Noida branch building exterior" class="w-full h-56 sm:h-64 object-cover rounded-sm">
                   <figcaption class="flex items-center justify-between">
-                    <span class="font-title text-title-md text-on-surface">ALPHA 1 — Greater Noida Exterior</span>
-                    <span class="font-label text-label-sm text-text-muted">Knowledge Park Belt</span>
+                    <span class="font-title text-title-md text-on-surface">Greater Noida Branch Exterior</span>
+                    <a href="/pg-in-greater-noida" class="font-label text-label-sm text-secondary hover:text-accent">View Branch →</a>
                   </figcaption>
                 </figure>
                 <figure class="rounded border border-border-slate bg-surface p-gutter-md flex flex-col gap-gutter-sm">
-                  <img src="../assets/images/branch-dehradun.jpg" alt="ALPHA 2 Dehradun building facade" class="w-full h-64 object-cover rounded-sm">
+                  <img src="/assets/images/branch-dehradun.webp" width="1344" height="756" loading="lazy" decoding="async" alt="Maa Jagdamba PG Dehradun branch building exterior" class="w-full h-56 sm:h-64 object-cover rounded-sm">
                   <figcaption class="flex items-center justify-between">
-                    <span class="font-title text-title-md text-on-surface">ALPHA 2 — Dehradun Exterior</span>
-                    <span class="font-label text-label-sm text-text-muted">University Corridor</span>
+                    <span class="font-title text-title-md text-on-surface">Dehradun Branch Exterior</span>
+                    <a href="/pg-in-dehradun" class="font-label text-label-sm text-secondary hover:text-accent">View Branch →</a>
                   </figcaption>
                 </figure>
               </div>
@@ -338,21 +332,19 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <div id="tab-panel-rules" role="tabpanel" aria-labelledby="tab-btn-rules" class="hidden flex-col gap-gutter-lg">
               <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
                 <article class="rounded border border-border-slate bg-surface p-gutter-lg flex flex-col gap-gutter-md">
-                  <h2 class="font-title text-title-lg text-on-surface">Safety &amp; Entry Guidelines</h2>
+                  <h2 class="font-title text-title-lg text-on-surface">Safety &amp; Wing Guidelines</h2>
                   <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-text-muted">
-                    <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">verified_user</span><span>Separate gated Boys and Girls wings with dedicated wardens.</span></li>
-                    <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">verified_user</span><span>Biometric / register entry after 10:00 PM with parent/office intimation for late shifts.</span></li>
-                    <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">verified_user</span><span>Valid college ID or employment proof required at check-in.</span></li>
-                    <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">verified_user</span><span>Visitors allowed only in the ground-floor reception lounge during visiting hours.</span></li>
+                    <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">verified_user</span><span>Separate Boys and Girls residential wings with dedicated male and female wardens.</span></li>
+                    <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">verified_user</span><span>24/7 CCTV monitoring, gated access, and controlled entry logs.</span></li>
+                    <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">verified_user</span><span>Restricted visitor policies in the Girls residential wing for resident safety.</span></li>
                   </ul>
                 </article>
                 <article class="rounded border border-border-slate bg-surface p-gutter-lg flex flex-col gap-gutter-md">
-                  <h2 class="font-title text-title-lg text-on-surface">Community &amp; Stay Terms</h2>
+                  <h2 class="font-title text-title-lg text-on-surface">Curfew, Deposit &amp; Stay Terms</h2>
                   <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-text-muted">
-                    <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">check_circle</span><span>Quiet study hours observed from 10:30 PM to 6:30 AM across corridors.</span></li>
-                    <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">check_circle</span><span>Strictly non-smoking and alcohol-free residential premises.</span></li>
-                    <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">check_circle</span><span>30-day prior notice required for security deposit refund on move-out.</span></li>
-                    <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">check_circle</span><span>Weekly room cleaning &amp; bed-linen change scheduled floor-wise.</span></li>
+                    <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">check_circle</span><span>Structured quiet hours for study and remote work, plus daily housekeeping.</span></li>
+                    <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">info</span><span><strong>[TODO: Add entry/curfew timings for Boys and Girls wings.]</strong></span></li>
+                    <li class="flex items-start gap-gutter-sm"><span class="material-symbols-outlined text-title-md text-accent shrink-0" aria-hidden="true">info</span><span><strong>[TODO: Add security deposit, ID requirements, and move-out notice period.]</strong></span></li>
                   </ul>
                 </article>
               </div>
@@ -363,28 +355,32 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       <!-- 2. Frequently Asked Questions -->
       <section class="bg-surface-alt border-t border-border-slate py-section-sm md:py-section-lg">
-        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-page-margin flex flex-col gap-gutter-xl">
           <div class="flex flex-col gap-gutter-xs max-w-prose">
             <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">Frequently Asked Questions</h2>
-            <p class="font-body text-body-lg text-text-muted text-pretty">Quick answers for students, working professionals, and parents.</p>
+            <p class="font-body text-body-lg text-text-muted text-pretty">Answers on rent, deposit, meals, curfew, and notice period.</p>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
             <details class="rounded border border-border-slate bg-surface p-gutter-lg" open>
-              <summary class="font-title text-title-md text-on-surface cursor-pointer">Are meals included in the monthly PG rent?</summary>
-              <p class="font-body text-body-md text-text-muted mt-gutter-sm">Yes. Freshly prepared breakfast, lunch, evening tea, and dinner are included every day, along with 24/7 RO drinking water.</p>
+              <summary class="font-title text-title-md text-on-surface cursor-pointer">What is the monthly rent for Single, Twin, and Triple rooms?</summary>
+              <p class="font-body text-body-md text-text-muted mt-gutter-sm"><strong>[TODO: Add exact monthly rent for Greater Noida and Dehradun room types.]</strong></p>
             </details>
             <details class="rounded border border-border-slate bg-surface p-gutter-lg" open>
-              <summary class="font-title text-title-md text-on-surface cursor-pointer">Do Boys and Girls have separate buildings?</summary>
-              <p class="font-body text-body-md text-text-muted mt-gutter-sm">Yes. Both our ALPHA 1 (Greater Noida) and ALPHA 2 (Dehradun) locations have completely separate Boys and Girls wings with dedicated wardens.</p>
+              <summary class="font-title text-title-md text-on-surface cursor-pointer">How much is the security deposit?</summary>
+              <p class="font-body text-body-md text-text-muted mt-gutter-sm"><strong>[TODO: Add security deposit amount and refund policy.]</strong></p>
             </details>
             <details class="rounded border border-border-slate bg-surface p-gutter-lg">
-              <summary class="font-title text-title-md text-on-surface cursor-pointer">What is the minimum stay duration and notice period?</summary>
-              <p class="font-body text-body-md text-text-muted mt-gutter-sm">Standard stay plans start at 3 months with a simple 1-month move-out notice period. Short internship stays can be discussed during your visit.</p>
+              <summary class="font-title text-title-md text-on-surface cursor-pointer">What food and water facilities are provided?</summary>
+              <p class="font-body text-body-md text-text-muted mt-gutter-sm">Fresh home-style breakfast, lunch, and dinner are included, along with purified RO drinking water on every floor and shared refrigerator access.</p>
             </details>
             <details class="rounded border border-border-slate bg-surface p-gutter-lg">
-              <summary class="font-title text-title-md text-on-surface cursor-pointer">Can parents visit and inspect the rooms beforehand?</summary>
-              <p class="font-body text-body-md text-text-muted mt-gutter-sm">Absolutely. Click “Book a Visit” anytime to schedule a guided tour of the rooms, kitchen, and dining hall with our branch coordinator.</p>
+              <summary class="font-title text-title-md text-on-surface cursor-pointer">What are the curfew and visitor rules?</summary>
+              <p class="font-body text-body-md text-text-muted mt-gutter-sm">Both wings have controlled gated entry and on-site wardens. <strong>[TODO: Add exact gate/curfew timings and visitor hours.]</strong></p>
+            </details>
+            <details class="rounded border border-border-slate bg-surface p-gutter-lg md:col-span-2">
+              <summary class="font-title text-title-md text-on-surface cursor-pointer">What is the notice period for vacating?</summary>
+              <p class="font-body text-body-md text-text-muted mt-gutter-sm"><strong>[TODO: Add move-out notice period and minimum stay requirement.]</strong></p>
             </details>
           </div>
         </div>
@@ -394,13 +390,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <!-- Persistent Deep Navy Footer -->
     <footer id="footer-contact" class="bg-primary text-on-primary">
-      <div class="max-w-7xl mx-auto px-page-margin py-section-sm grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+      <div class="max-w-7xl mx-auto px-4 sm:px-page-margin py-section-sm grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
         <div class="md:col-span-4 flex flex-col gap-gutter-sm">
           <div class="flex items-center gap-gutter-sm">
             <div class="w-9 h-9 rounded-sm bg-secondary text-on-secondary flex items-center justify-center">
               <span class="material-symbols-outlined text-title-md" aria-hidden="true">apartment</span>
             </div>
-            <span class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">SAMPLE PG</span>
+            <span class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">Maa Jagdamba PG</span>
           </div>
           <p class="font-body text-body-sm text-border-subtle max-w-prose text-pretty" data-design-text-token="body-sm">
             Safe, hygienic, and comfortable Paying Guest accommodation with separate Boys and Girls wings in Greater Noida and Dehradun.
@@ -410,20 +406,20 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <div class="md:col-span-3 flex flex-col gap-gutter-sm">
           <h3 class="font-label text-label-lg text-on-primary" data-design-text-token="label-lg">Quick Links</h3>
           <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-border-subtle">
-            <li><a href="../home/Home.html" class="hover:text-on-primary transition-colors duration-state-change" data-design-text-token="body-sm">Home</a></li>
-            <li><a href="../about-us/AboutUs.html" class="hover:text-on-primary transition-colors duration-state-change" data-design-text-token="body-sm">About Us</a></li>
-            <li><a href="../services-amenities/ServicesAndAmenities.html" class="hover:text-on-primary transition-colors duration-state-change" data-design-text-token="body-sm">Services</a></li>
-            <li><a href="../rooms-gallery/RoomsAndGallery.html" class="hover:text-on-primary transition-colors duration-state-change" data-design-text-token="body-sm">Rooms &amp; Meals</a></li>
-            <li><a href="../reviews/Reviews.html" class="hover:text-on-primary transition-colors duration-state-change" data-design-text-token="body-sm">Reviews</a></li>
-            <li><a href="../contact/ContactUs.html" class="hover:text-on-primary transition-colors duration-state-change" data-design-text-token="body-sm">Contact</a></li>
+            <li><a href="/" class="hover:text-on-primary transition-colors duration-state-change" data-design-text-token="body-sm">Home</a></li>
+            <li><a href="/about-us/AboutUs.html" class="hover:text-on-primary transition-colors duration-state-change" data-design-text-token="body-sm">About Us</a></li>
+            <li><a href="/services-amenities/ServicesAndAmenities.html" class="hover:text-on-primary transition-colors duration-state-change" data-design-text-token="body-sm">Services</a></li>
+            <li><a href="/rooms-gallery/RoomsAndGallery.html" class="hover:text-on-primary transition-colors duration-state-change" data-design-text-token="body-sm">Rooms &amp; Meals</a></li>
+            <li><a href="/reviews/Reviews.html" class="hover:text-on-primary transition-colors duration-state-change" data-design-text-token="body-sm">Reviews</a></li>
+            <li><a href="/contact/ContactUs.html" class="hover:text-on-primary transition-colors duration-state-change" data-design-text-token="body-sm">Contact</a></li>
           </ul>
         </div>
 
         <div class="md:col-span-2 flex flex-col gap-gutter-sm">
           <h3 class="font-label text-label-lg text-on-primary" data-design-text-token="label-lg">Locations</h3>
           <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-border-subtle">
-            <li data-design-text-token="body-sm">Greater Noida</li>
-            <li data-design-text-token="body-sm">Dehradun</li>
+            <li><a href="/pg-in-greater-noida" class="hover:text-on-primary transition-colors duration-state-change" data-design-text-token="body-sm">Greater Noida</a></li>
+            <li><a href="/pg-in-dehradun" class="hover:text-on-primary transition-colors duration-state-change" data-design-text-token="body-sm">Dehradun</a></li>
           </ul>
         </div>
 
@@ -432,20 +428,26 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-border-subtle">
             <li class="flex items-center gap-gutter-sm">
               <span class="material-symbols-outlined text-body-md" aria-hidden="true">call</span>
-              <span class="tabular-nums" data-design-text-token="body-sm">98xxxxxxxx</span>
+              <span>[TODO: Add PG phone / WhatsApp]</span>
             </li>
             <li class="flex items-center gap-gutter-sm">
               <span class="material-symbols-outlined text-body-md" aria-hidden="true">mail</span>
-              <span data-design-text-token="body-sm">pg@mail</span>
+              <span>[TODO: Add PG email]</span>
             </li>
           </ul>
         </div>
       </div>
 
       <div class="border-t border-secondary">
-        <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-sm font-body text-body-sm text-border-subtle">
-          <span data-design-text-token="body-sm">© 2026 SAMPLE PG. All rights reserved.</span>
+        <div class="max-w-7xl mx-auto px-4 sm:px-page-margin py-gutter-md flex flex-col md:flex-row items-center justify-between gap-gutter-sm font-body text-body-sm text-border-subtle text-center md:text-left">
+          <span data-design-text-token="body-sm">© 2026 Maa Jagdamba PG. All rights reserved.</span>
           <span data-design-text-token="body-sm">Boys &amp; Girls Separate Accommodation</span>
+          <span class="text-xs text-border-subtle/90">
+            Developed by
+            <a href="https://www.instagram.com/4ryan.web?utm_source=ig_web_button_share_sheet&amp;hvrq=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" class="underline hover:text-on-primary">Aryan Tripathi (@4ryan.web)</a>
+            &amp;
+            <a href="https://www.instagram.com/thecodecrush1/?utm_source=ig_web_button_share_sheet" target="_blank" rel="noopener noreferrer" class="underline hover:text-on-primary">Kalendra Yadav (@thecodecrush1)</a>
+          </span>
         </div>
       </div>
     </footer>
@@ -462,22 +464,22 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </button>
       </div>
       <p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Schedule a walkthrough at our Greater Noida or Dehradun branch.</p>
-      <form onsubmit="handleVisitSubmit(event)" class="flex flex-col gap-gutter-md">
+      <form class="flex flex-col gap-gutter-md" novalidate>
         <div class="flex flex-col gap-gutter-xs">
           <label for="visit-name" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Full Name</label>
-          <input id="visit-name" type="text" required placeholder="Enter your name" class="rounded-sm border border-border-slate bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-accent focus:ring-accent">
+          <input id="visit-name" name="name" type="text" required placeholder="Enter your full name" class="rounded-sm border border-border-slate bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-accent focus:ring-accent">
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
           <div class="flex flex-col gap-gutter-xs">
             <label for="visit-city" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Branch</label>
-            <select id="visit-city" class="rounded-sm border border-border-slate bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-accent focus:ring-accent">
+            <select id="visit-city" name="branch" class="rounded-sm border border-border-slate bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-accent focus:ring-accent">
               <option>Greater Noida</option>
               <option>Dehradun</option>
             </select>
           </div>
           <div class="flex flex-col gap-gutter-xs">
             <label for="visit-wing" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Wing</label>
-            <select id="visit-wing" class="rounded-sm border border-border-slate bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-accent focus:ring-accent">
+            <select id="visit-wing" name="wing" class="rounded-sm border border-border-slate bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-accent focus:ring-accent">
               <option>Boys Wing</option>
               <option>Girls Wing</option>
             </select>
@@ -485,37 +487,41 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
         <div class="flex flex-col gap-gutter-xs">
           <label for="visit-phone" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Phone Number</label>
-          <input id="visit-phone" type="tel" required placeholder="98xxxxxxxx" class="rounded-sm border border-border-slate bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-accent focus:ring-accent">
+          <input id="visit-phone" name="phone" type="tel" required placeholder="10-digit mobile number" class="rounded-sm border border-border-slate bg-surface px-3 py-2 font-body text-body-md text-on-surface focus:border-accent focus:ring-accent">
         </div>
         <button type="submit" class="w-full inline-flex items-center justify-center px-6 py-3 rounded bg-secondary text-on-secondary font-label text-label-lg hover:bg-accent transition-colors duration-state-change">
           <span data-design-text-token="label-lg">Confirm Visit Request</span>
         </button>
       </form>
-      <p id="visit-success" class="hidden rounded-sm bg-surface-alt border border-border-subtle px-3 py-2 font-body text-body-sm text-secondary" data-design-text-token="body-sm">
-        Visit request noted! Our branch coordinator will call you shortly on your number.
-      </p>
+      <p id="visit-success" class="hidden" role="status"></p>
+      <p id="visit-error" class="hidden" role="alert"></p>
     </div>
   </div>
 
   <script>
     function toggleMobileNav() {
       var nav = document.getElementById('mobile-nav');
-      if (nav) nav.classList.toggle('hidden');
+      var btn = document.querySelector('[aria-controls="mobile-nav"]');
+      if (nav) {
+        var isHidden = nav.classList.toggle('hidden');
+        if (btn) btn.setAttribute('aria-expanded', String(!isHidden));
+      }
     }
     function openVisitModal() {
       var modal = document.getElementById('visit-modal');
       var success = document.getElementById('visit-success');
+      var err = document.getElementById('visit-error');
       if (success) success.classList.add('hidden');
-      if (modal) modal.classList.remove('hidden');
+      if (err) err.classList.add('hidden');
+      if (modal) {
+        modal.classList.remove('hidden');
+        var nameInput = document.getElementById('visit-name');
+        if (nameInput) nameInput.focus();
+      }
     }
     function closeVisitModal() {
       var modal = document.getElementById('visit-modal');
       if (modal) modal.classList.add('hidden');
-    }
-    function handleVisitSubmit(e) {
-      e.preventDefault();
-      var success = document.getElementById('visit-success');
-      if (success) success.classList.remove('hidden');
     }
     function switchDetailTab(name) {
       var tabs = ['rooms', 'meals', 'gallery', 'rules'];
@@ -536,6 +542,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       });
     }
   </script>
-  <script src="../assets/js/animations.js"></script>
+  <script src="/assets/js/animations.js"></script>
+  <script src="/assets/js/forms.js"></script>
 
 </body></html>

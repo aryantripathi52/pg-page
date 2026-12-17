@@ -1,0 +1,20 @@
+{
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/home/Home.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home/",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
+}

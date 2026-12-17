@@ -173,19 +173,19 @@
       });
     }
 
-    // Sticky mobile quick-action bar (Call, WhatsApp, Book Visit) on phone screens
+    // Sticky mobile quick-action bar (Branches, Contact, Book Visit) on phone screens
     if (!document.getElementById('pg-mobile-bar')) {
       const bar = document.createElement('div');
       bar.id = 'pg-mobile-bar';
       bar.className = 'md:hidden fixed bottom-0 inset-x-0 z-40 bg-surface/95 backdrop-blur border-t border-border-slate px-3 py-2 grid grid-cols-3 gap-2 shadow-[0_-6px_20px_-8px_rgba(8,37,103,0.18)]';
       bar.innerHTML =
-        '<a href="tel:+919800000000" class="inline-flex items-center justify-center gap-1.5 min-h-[42px] rounded-sm border border-border-slate bg-surface-alt text-primary font-label text-label-sm active:scale-95 transition-transform">' +
-          '<span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">call</span>' +
-          '<span>Call</span>' +
+        '<a href="/pg-in-greater-noida" class="inline-flex items-center justify-center gap-1.5 min-h-[42px] rounded-sm border border-border-slate bg-surface-alt text-primary font-label text-label-sm active:scale-95 transition-transform">' +
+          '<span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">location_on</span>' +
+          '<span>Branches</span>' +
         '</a>' +
-        '<a href="https://wa.me/919800000000" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 min-h-[42px] rounded-sm border border-emerald-200 bg-emerald-50 text-emerald-800 font-label text-label-sm active:scale-95 transition-transform">' +
-          '<span class="material-symbols-outlined text-title-md text-emerald-700" aria-hidden="true">chat</span>' +
-          '<span>WhatsApp</span>' +
+        '<a href="/contact/ContactUs.html" class="inline-flex items-center justify-center gap-1.5 min-h-[42px] rounded-sm border border-border-slate bg-surface-alt text-primary font-label text-label-sm active:scale-95 transition-transform">' +
+          '<span class="material-symbols-outlined text-title-md text-accent" aria-hidden="true">mail</span>' +
+          '<span>Contact</span>' +
         '</a>' +
         '<button type="button" id="pg-mobile-book-btn" class="inline-flex items-center justify-center gap-1.5 min-h-[42px] rounded-sm bg-secondary text-on-secondary font-label text-label-sm active:scale-95 transition-transform">' +
           '<span class="material-symbols-outlined text-title-md" aria-hidden="true">event_available</span>' +
